@@ -1,0 +1,140 @@
+$ SP/GitHub/lab3/build/group
+KI-251
+[exit 0]
+
+$ SP/GitHub/lab3/build/surname
+KI-251 Opimakh
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+0
+Enter the Fibonacci number (0-93): F(0) = 0
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+0
+Enter the Fibonacci number (0-93): F(0) = 0
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+1
+Enter the Fibonacci number (0-93): F(1) = 1
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+1
+Enter the Fibonacci number (0-93): F(1) = 1
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+2
+Enter the Fibonacci number (0-93): F(2) = 1
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+2
+Enter the Fibonacci number (0-93): F(2) = 1
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+10
+Enter the Fibonacci number (0-93): F(10) = 55
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+10
+Enter the Fibonacci number (0-93): F(10) = 55
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+21
+Enter the Fibonacci number (0-93): F(21) = 10946
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+21
+Enter the Fibonacci number (0-93): F(21) = 10946
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+40
+Enter the Fibonacci number (0-93): F(40) = 102334155
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+40
+Enter the Fibonacci number (0-93): F(40) = 102334155
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+93
+Enter the Fibonacci number (0-93): F(93) = 12200160415121876738
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+93
+Enter the Fibonacci number (0-93): F(93) = 12200160415121876738
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+-1
+Enter the Fibonacci number (0-93): Please enter an integer between 0 and 93.
+[exit 1]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+-1
+Enter the Fibonacci number (0-93): Please enter an integer between 0 and 93.
+[exit 1]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+94
+Enter the Fibonacci number (0-93): Please enter an integer between 0 and 93.
+[exit 1]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+94
+Enter the Fibonacci number (0-93): Please enter an integer between 0 and 93.
+[exit 1]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+abc
+Enter the Fibonacci number (0-93): Please enter an integer between 0 and 93.
+[exit 1]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+abc
+Enter the Fibonacci number (0-93): Please enter an integer between 0 and 93.
+[exit 1]
+
+$ SP/GitHub/lab3/build/fibonacci_c
+Enter the Fibonacci number (0-93): Please enter an integer between 0 and 93.
+[exit 1]
+
+$ SP/GitHub/lab3/build/fibonacci_asm
+Enter the Fibonacci number (0-93): Please enter an integer between 0 and 93.
+[exit 1]
+
+$ SP/GitHub/lab3/build/fibonacci_original
+0
+Enter the Fibonacci number (0-93): F(0) = 0
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_original
+1
+Enter the Fibonacci number (0-93): F(1) = 1
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_original
+2
+Enter the Fibonacci number (0-93): F(2) = 1
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_original
+10
+Enter the Fibonacci number (0-93): F(10) = 55
+[exit 0]
+
+$ SP/GitHub/lab3/build/fibonacci_original
+21
+Enter the Fibonacci number (0-93): F(21) = 10946
+[exit 0]
