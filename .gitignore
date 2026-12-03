@@ -1,0 +1,10 @@
+.idea/
+.vscode/
+.project
+.classpath
+.settings/
+*.o
+*.obj
+build/
+*.trace
+__pycache__/
